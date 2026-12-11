@@ -1,0 +1,23 @@
+# 构建产物
+*.apk
+*.aab
+*.jks
+*.keystore
+build/
+.gradle/
+local.properties
+*.idsig
+
+# 运行数据与隐私（不进仓库）
+server/data/
+server/memory/
+server/giftwall/
+server/uploads/
+server/tts-cache/
+server/.env
+server/backups/
+
+# 临时文件
+*.log
+__pycache__/
+.DS_Store
