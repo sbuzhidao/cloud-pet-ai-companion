@@ -34,9 +34,37 @@
 
 ## 部分素材展示
 
-![宠物动作](showcase/action_eat_adult.png)
-![换装素材](showcase/blackberry_dress.jpg)
-![饲养员端成长树](showcase/tree_spring_adult.png)
+### 宠物动作与形态（多阶段成长体系）
+
+| 抱抱 | 吃饭 | 睡觉 | 发呆 |
+|---|---|---|---|
+| ![抱抱](showcase/action_hug_adult.png) | ![吃饭](showcase/action_eat_adult.png) | ![睡觉](showcase/pose_sleep.png) | ![发呆](showcase/action_daze_adult.png) |
+
+### 节日主题运营（圣诞 / 万圣 / 生日 / 新春）
+
+| 圣诞主题 | 圣诞服装 | 圣诞树 | 万圣节 | 生日 | 新春灯笼 |
+|---|---|---|---|---|---|
+| ![圣诞](showcase/theme_adult_christmas.png) | ![圣诞服装](showcase/outfit_christmas.png) | ![圣诞树](showcase/prop_christmas_tree.png) | ![万圣](showcase/outfit_halloween.png) | ![生日](showcase/outfit_birthday.png) | ![新春](showcase/prop_spring_lantern.png) |
+
+### 皮肤系统（换装与装扮）
+
+| 星空 | 草莓 | 冬日 |
+|---|---|---|
+| ![星空](showcase/skin_starry_adult.png) | ![草莓](showcase/skin_strawberry_adult.png) | ![冬日](showcase/skin_winter_adult.png) |
+
+### 生命起点：孵化故事线
+
+| 蛋 | 破壳 | 孵化 |
+|---|---|---|
+| ![蛋](showcase/egg.png) | ![破壳](showcase/egg_cracked.png) | ![孵化](showcase/egg_hatching.png) |
+
+### 饲养员端：四季成长树与礼物
+
+| 种子 | 春日成年树 | 冬日成年树 | 云灯笼 | 金叶子 |
+|---|---|---|---|---|
+| ![种子](showcase/tree_seed.png) | ![春树](showcase/tree_spring_adult.png) | ![冬树](showcase/tree_winter_adult.png) | ![云灯笼](showcase/cloudlantern_1.png) | ![金叶子](showcase/leaf_gold.png) |
+
+> 以上均为应用内实际运行素材，全部由 AI 图像生成管线产出（`tools/` 脚本批量生成），通过服务端热更新分发到客户端。
 
 ---
 
